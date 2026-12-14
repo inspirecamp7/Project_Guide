@@ -47,6 +47,7 @@ Backend와 Frontend는 복잡하지 않게 구성합니다.
 | Frontend | React 19.3.x(React Router, Zustand, Vite), NextJS |
 | Backend | Spring Boot 4.0.x, Java 17, Data JPA, Validation, Spring Security 7.x, JWT |
 | AI | Spring AI 2.0.x (Backend와 **같은 프로젝트**) – Chat, RAG, Tool 또는 MCP |
+| LLM | OpenAI (채팅 · 임베딩) / (선택) Upstage – **채팅(Solar Pro 4) · OCR만** |
 | Database | MariaDB (RDB) + PGvector (Vector DB) – 분리 |
 
 ## 평가 배점 (총 100점)
